@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>if(/(^|\.)github\.io$/.test(location.hostname))location.replace("https://noweiz.com/"+location.search+location.hash);</script>
 <title>Noweiz HUB, avec Nojah et Weizix</title>
-<meta name="description" content="L’order flow avec Nojah, l’ICT avec Weizix. Nojah trade le Nasdaq en live sur TikTok ; avec Weizix, sur les mêmes comptes : 38 341 $ de payouts depuis juin 2026. Rejoins Noweiz HUB, notre communauté sur Telegram.">
+<meta name="description" content="L’order flow avec Nojah, l’ICT avec Weizix. Nojah trade le Nasdaq en live sur TikTok ; avec Weizix, sur les mêmes comptes : 44 035 $ de payouts. Rejoins Noweiz HUB, notre communauté sur Telegram.">
 <link rel="canonical" href="https://noweiz.com/">
 <meta name="theme-color" content="#0C0C0F">
 <meta name="color-scheme" content="dark">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://noweiz.com/">
 <meta property="og:title" content="Noweiz HUB, avec Nojah et Weizix">
 <meta property="og:description" content="L’order flow avec Nojah, l’ICT avec Weizix. Rejoins Noweiz HUB, notre communauté sur Telegram.">
-<meta property="og:image" content="https://noweiz.com/og.jpg">
+<meta property="og:image" content="https://noweiz.com/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Noweiz HUB : l’order flow avec Nojah, l’ICT avec Weizix.">
@@ -322,6 +322,16 @@ button.btn { cursor: pointer; }
 
 .chart-more { margin-top: 22px; }
 
+/* ---------- LucidMaxx (28/12) ---------- */
+.maxx { display: grid; gap: 28px clamp(32px, 5vw, 80px); align-items: center; margin-top: clamp(48px, 6vw, 88px); }
+.maxx-tag { display: inline-block; margin-bottom: 16px; padding: 5px 13px; border-radius: 999px; background: var(--money); color: #0c0c0f; font-size: 14px; font-weight: 600; }
+.maxx .h2 { margin-bottom: 14px; }
+.maxx div p:last-child { max-width: 46ch; color: var(--muted); text-wrap: pretty; }
+.maxx figure { margin: 0; padding: 8px; border-radius: 16px; background: #101014; box-shadow: 0 0 0 1px var(--line-2), 0 0 90px -36px rgba(58, 230, 138, .55); }
+.maxx img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.maxx figcaption { margin: 8px 6px 2px; color: var(--muted); font-size: 14px; }
+@media (min-width: 860px) { .maxx { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); } }
+
 /* ---------- le mur : mes certificats qui défilent lentement en fond ----------
    Du haut de la page jusque sous la courbe, puis fondu vers le noir. Construit par le script
    à partir de la liste .certs ; sans script, il n'y a pas de mur et la grille reste affichée. */
@@ -346,6 +356,8 @@ html:not([data-rubans]) #rubans { display: none; }
   opacity: 0; transition: opacity 1.6s ease .3s;
 }
 .bgwall.is-ready { opacity: 1; }
+/* le bas du mur se fond dans la page : pas de coupure nette au-dessus de LucidMaxx */
+.bgwall { -webkit-mask-image: linear-gradient(0deg, transparent, #000 220px); mask-image: linear-gradient(0deg, transparent, #000 220px); }
 .bgwall-rows { display: grid; gap: var(--wall-gap); opacity: .3; }
 .wall-track {
   display: flex; gap: var(--wall-gap); width: max-content;
@@ -602,7 +614,7 @@ html.has-viewer { overflow: hidden; }
             <a class="btn btn-line" href="https://discord.gg/zVJuSdCjSG" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-discord"/></svg>Discord de la communauté</a>
           </div>
           <p class="actions-note">Noweiz&nbsp;HUB, c’est notre communauté sur Telegram.</p>
-          <p class="actions-note academy-note" id="academy-note" hidden>Notre formation ouvre le 3&nbsp;janvier 2027 à 10&nbsp;h&nbsp;: <a href="https://academy.noweiz.com/">rejoins la liste d’attente de Noweiz&nbsp;Academy</a>.</p>
+          <p class="actions-note academy-note" id="academy-note" hidden>Notre formation ouvre le 4&nbsp;janvier 2027 à 0&nbsp;h&nbsp;05&nbsp;: <a href="https://academy.noweiz.com/">rejoins la liste d’attente de Noweiz&nbsp;Academy</a>.</p>
           <script>/* la liste d'attente ouvre le 26/11/2026 à 10 h (heure de Paris) */ if (Date.now() >= Date.parse("2026-11-26T10:00:00+01:00")) document.getElementById("academy-note").hidden = false;</script>
         </div>
       </div>
@@ -613,45 +625,57 @@ html.has-viewer { overflow: hidden; }
     <div class="wrap">
       <h2 class="h2" id="payouts-titre">Nos payouts</h2>
       <div class="pay-head">
-        <p class="total"><span class="sr">38&nbsp;341&nbsp;$</span><span class="total-num" aria-hidden="true"><span class="ghost">38&nbsp;341&nbsp;$</span><span class="live" id="total-live">38&nbsp;341&nbsp;$</span></span></p>
-        <p class="total-sub">de payouts reçus depuis juin&nbsp;2026, toutes prop firms confondues.</p>
+        <p class="total"><span class="sr">44&nbsp;035&nbsp;$</span><span class="total-num" aria-hidden="true"><span class="ghost">44&nbsp;035&nbsp;$</span><span class="live" id="total-live">44&nbsp;035&nbsp;$</span></span></p>
+        <p class="total-sub">de payouts reçus depuis août&nbsp;2025, toutes prop firms confondues.</p>
       </div>
-      <p class="fine pay-note">Nojah et Weizix tradent ensemble, sur les mêmes comptes&nbsp;: les certificats sont au nom de Nojah.</p>
+      <p class="fine pay-note">Nojah et Weizix tradent ensemble, sur les mêmes comptes&nbsp;: les certificats sont au nom de Nojah ou de Noweiz.</p>
 
       <figure class="chart">
-        <figcaption class="chart-cap"><strong>Lucid Trading, Topstep et FTMO</strong><span>Cumul des 16&nbsp;payouts de Nojah et Weizix, du 11&nbsp;juin au 30&nbsp;novembre&nbsp;2026</span></figcaption>
+        <figcaption class="chart-cap"><strong>Lucid Trading, Topstep et FTMO</strong><span>Cumul des 20&nbsp;payouts de Nojah et Weizix, du 20&nbsp;août&nbsp;2025 au 14&nbsp;décembre&nbsp;2026</span></figcaption>
         <div class="plot-wrap">
           <div class="plot" id="plot" tabindex="0" role="group" aria-roledescription="graphique"
-               aria-label="Courbe du cumul des payouts de Nojah et Weizix, chez Lucid Trading, Topstep et FTMO : 1 165 $ le 11 juin 2026, puis 38 341 $ au 30 novembre 2026. Utilise les flèches gauche et droite pour parcourir les 16 payouts."></div>
+               aria-label="Courbe du cumul des payouts de Nojah et Weizix, chez Lucid Trading, Topstep et FTMO : 870 $ le 20 août 2025, puis 44 035 $ au 14 décembre 2026. Utilise les flèches gauche et droite pour parcourir les 20 payouts."></div>
         </div>
-        <p class="chart-note">Les <span class="money">38&nbsp;341&nbsp;$</span> sont tous prouvés par les certificats de Nojah&nbsp;: <span class="money">31&nbsp;491&nbsp;$</span> chez Lucid Trading (13&nbsp;certificats), <span class="money">3&nbsp;183&nbsp;$</span> chez Topstep (2&nbsp;preuves) et <span class="money">3&nbsp;667&nbsp;$</span> chez FTMO (1&nbsp;certificat).</p>
-        <p class="chart-more" id="certs-more" hidden><button class="btn btn-line" type="button" id="certs-open">Voir les 16&nbsp;certificats</button></p>
+        <p class="chart-note"><span class="money">31&nbsp;491&nbsp;$</span> chez Lucid Trading (13&nbsp;payouts), <span class="money">6&nbsp;627&nbsp;$</span> chez Topstep (5) et <span class="money">5&nbsp;917&nbsp;$</span> chez FTMO (2, statut Bronze). Tout est prouvé&nbsp;: 19&nbsp;certificats, et l’historique Topstep pour le tout premier.</p>
+        <p class="chart-more" id="certs-more" hidden><button class="btn btn-line" type="button" id="certs-open">Voir les 20&nbsp;preuves</button></p>
       </figure>
 
-      <div class="certs-head">
-        <h3 class="h3">Les certificats de Nojah</h3>
-        <p>Lucid Trading, Topstep et FTMO. Ouvre un certificat pour le voir en grand.</p>
+      <div class="maxx">
+        <div>
+          <p class="maxx-tag">Sur invitation seulement</p>
+          <h3 class="h2">Choisis pour LucidMaxx</h3>
+          <p>C’est un programme de Lucid Trading qu’on ne peut pas demander&nbsp;: la prop firm choisit elle-même ses traders, d’après leurs résultats.</p>
+        </div>
+        <figure><img src="img/lucidmaxx.webp" width="618" height="268" loading="lazy" decoding="async" alt="L’invitation de Lucid Trading, en anglais : « Your cooldown is over. You’ve earned LucidMaxx. »"><figcaption>L’invitation reçue de Lucid Trading</figcaption></figure>
       </div>
-      <!-- Captures des apps Lucid Trading, Topstep et FTMO, seulement recadrées : les dates et montants viennent des certificats.
-           Sur les certificats d’octobre et de novembre, le QR code et le code du certificat sont masqués. -->
+
+      <div class="certs-head">
+        <h3 class="h3">Les preuves, une par une</h3>
+        <p>Lucid Trading, Topstep et FTMO. Ouvre une preuve pour la voir en grand.</p>
+      </div>
+      <!-- Les certificats d'origine envoyés par Nojah le 28/12/2026, seulement réduits : les dates et montants viennent des certificats.
+           Les QR codes restent visibles, à la demande de Nojah (19/12) : ils mènent à la page de vérification de FTMO, Topstep ou Lucid Trading. -->
       <ul class="certs" id="certs">
-        <li><a class="cert" href="img/certificats/ftmo-2026-11-30.webp" data-date="2026-11-30" data-montant="3667.64" data-firme="FTMO"><img class="fit-contain" src="img/certificats/ftmo-2026-11-30.webp" width="337" height="337" loading="lazy" decoding="async" alt="Certificat de récompense FTMO au nom de Nojah (FxJOHAN) : 3 667,64 $, le 30 novembre 2026. QR code masqué."><span class="cert-meta"><span class="cert-date">30&nbsp;novembre&nbsp;2026, FTMO</span><span class="cert-amount">3&nbsp;667&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/topstep-2026-11-26.webp" data-date="2026-11-26" data-montant="1559" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-11-26.webp" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 1 559 $, le 26 novembre 2026. QR code masqué."><span class="cert-meta"><span class="cert-date">26&nbsp;novembre&nbsp;2026, Topstep</span><span class="cert-amount">1&nbsp;559&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/topstep-2026-11-19.webp" data-date="2026-11-19" data-montant="1624" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-11-19.webp" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 1 624 $, le 19 novembre 2026. QR code masqué."><span class="cert-meta"><span class="cert-date">19&nbsp;novembre&nbsp;2026, Topstep</span><span class="cert-amount">1&nbsp;624&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-10-23.webp" data-date="2026-10-23" data-montant="1500"><img class="mur-doux" src="img/certificats/lucid-2026-10-23.webp" width="477" height="337" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 500 $, le 23 octobre 2026. QR code et code du certificat masqués."><span class="cert-meta"><span class="cert-date">23&nbsp;octobre&nbsp;2026</span><span class="cert-amount">1&nbsp;500&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-10-20.webp" data-date="2026-10-20" data-montant="1000"><img class="mur-doux" src="img/certificats/lucid-2026-10-20.webp" width="477" height="337" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 000 $, le 20 octobre 2026. QR code et code du certificat masqués."><span class="cert-meta"><span class="cert-date">20&nbsp;octobre&nbsp;2026</span><span class="cert-amount">1&nbsp;000&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-08-20.webp" data-date="2026-08-20" data-montant="4817"><img src="img/certificats/lucid-2026-08-20.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 4 817 $, le 20 août 2026."><span class="cert-meta"><span class="cert-date">20&nbsp;août&nbsp;2026</span><span class="cert-amount">4&nbsp;817&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-08-18.webp" data-date="2026-08-18" data-montant="2000"><img src="img/certificats/lucid-2026-08-18.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 18 août 2026."><span class="cert-meta"><span class="cert-date">18&nbsp;août&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-08-17.webp" data-date="2026-08-17" data-montant="3691"><img src="img/certificats/lucid-2026-08-17.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 3 691 $, le 17 août 2026."><span class="cert-meta"><span class="cert-date">17&nbsp;août&nbsp;2026</span><span class="cert-amount">3&nbsp;691&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-08-12.webp" data-date="2026-08-12" data-montant="4500"><img src="img/certificats/lucid-2026-08-12.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 4 500 $, le 12 août 2026."><span class="cert-meta"><span class="cert-date">12&nbsp;août&nbsp;2026</span><span class="cert-amount">4&nbsp;500&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-08-07.webp" data-date="2026-08-07" data-montant="2500"><img src="img/certificats/lucid-2026-08-07.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 7 août 2026."><span class="cert-meta"><span class="cert-date">7&nbsp;août&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-07-31.webp" data-date="2026-07-31" data-montant="2000"><img src="img/certificats/lucid-2026-07-31.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 31 juillet 2026."><span class="cert-meta"><span class="cert-date">31&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
-        <!-- data-mur="non" : gardé dans la visionneuse et la courbe, mais pas dans le mur tant que la capture garde la bulle « View Certificate ». -->
-        <li><a class="cert" href="img/certificats/lucid-2026-07-30.webp" data-date="2026-07-30" data-montant="2500" data-mur="non"><img src="img/certificats/lucid-2026-07-30.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 30 juillet 2026. Une bulle « View Certificate » de l’app couvre le bas du montant."><span class="cert-meta"><span class="cert-date">30&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-07-24.webp" data-date="2026-07-24" data-montant="2500"><img src="img/certificats/lucid-2026-07-24.webp" width="263" height="186" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 24 juillet 2026."><span class="cert-meta"><span class="cert-date">24&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-07-17.webp" data-date="2026-07-17" data-montant="2000"><img src="img/certificats/lucid-2026-07-17.webp" width="477" height="337" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 17 juillet 2026."><span class="cert-meta"><span class="cert-date">17&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-06-22.webp" data-date="2026-06-22" data-montant="1318"><img src="img/certificats/lucid-2026-06-22.webp" width="477" height="337" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 318 $, le 22 juin 2026."><span class="cert-meta"><span class="cert-date">22&nbsp;juin&nbsp;2026</span><span class="cert-amount">1&nbsp;318&nbsp;$</span></span></a></li>
-        <li><a class="cert" href="img/certificats/lucid-2026-06-11.webp" data-date="2026-06-11" data-montant="1165"><img src="img/certificats/lucid-2026-06-11.webp" width="477" height="337" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 165 $, le 11 juin 2026."><span class="cert-meta"><span class="cert-date">11&nbsp;juin&nbsp;2026</span><span class="cert-amount">1&nbsp;165&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/ftmo-2026-12-14.webp?v=2" data-date="2026-12-14" data-montant="2250.07" data-firme="FTMO"><img class="fit-contain" src="img/certificats/ftmo-2026-12-14.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Certificat de récompense FTMO au nom de Noweiz : 2 250,07 $, le 14 décembre 2026."><span class="cert-meta"><span class="cert-date">14&nbsp;décembre&nbsp;2026, FTMO</span><span class="cert-amount">2&nbsp;250&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/topstep-2026-12-04.webp?v=2" data-date="2026-12-04" data-montant="1970" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-12-04.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 1 970 $, le 4 décembre 2026."><span class="cert-meta"><span class="cert-date">4&nbsp;décembre&nbsp;2026, Topstep</span><span class="cert-amount">1&nbsp;970&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/ftmo-2026-11-30.webp?v=2" data-date="2026-11-30" data-montant="3667.64" data-firme="FTMO"><img class="fit-contain" src="img/certificats/ftmo-2026-11-30.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Certificat de récompense FTMO au nom de Noweiz : 3 667,64 $, le 30 novembre 2026."><span class="cert-meta"><span class="cert-date">30&nbsp;novembre&nbsp;2026, FTMO</span><span class="cert-amount">3&nbsp;667&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/topstep-2026-11-26.webp?v=2" data-date="2026-11-26" data-montant="1559" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-11-26.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 1 559 $, le 26 novembre 2026."><span class="cert-meta"><span class="cert-date">26&nbsp;novembre&nbsp;2026, Topstep</span><span class="cert-amount">1&nbsp;559&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/topstep-2026-11-19.webp?v=2" data-date="2026-11-19" data-montant="1624" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-11-19.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 1 624 $, le 19 novembre 2026."><span class="cert-meta"><span class="cert-date">19&nbsp;novembre&nbsp;2026, Topstep</span><span class="cert-amount">1&nbsp;624&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-10-23.webp?v=2" data-date="2026-10-23" data-montant="1500"><img class="mur-doux" src="img/certificats/lucid-2026-10-23.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 500 $, le 23 octobre 2026."><span class="cert-meta"><span class="cert-date">23&nbsp;octobre&nbsp;2026</span><span class="cert-amount">1&nbsp;500&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-10-20.webp?v=2" data-date="2026-10-20" data-montant="1000"><img class="mur-doux" src="img/certificats/lucid-2026-10-20.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 000 $, le 20 octobre 2026."><span class="cert-meta"><span class="cert-date">20&nbsp;octobre&nbsp;2026</span><span class="cert-amount">1&nbsp;000&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-08-20.webp?v=2" data-date="2026-08-20" data-montant="4817"><img src="img/certificats/lucid-2026-08-20.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 4 817 $, le 20 août 2026."><span class="cert-meta"><span class="cert-date">20&nbsp;août&nbsp;2026</span><span class="cert-amount">4&nbsp;817&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-08-18.webp?v=2" data-date="2026-08-18" data-montant="2000"><img src="img/certificats/lucid-2026-08-18.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 18 août 2026."><span class="cert-meta"><span class="cert-date">18&nbsp;août&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-08-17.webp?v=2" data-date="2026-08-17" data-montant="3691"><img src="img/certificats/lucid-2026-08-17.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 3 691 $, le 17 août 2026."><span class="cert-meta"><span class="cert-date">17&nbsp;août&nbsp;2026</span><span class="cert-amount">3&nbsp;691&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-08-12.webp?v=2" data-date="2026-08-12" data-montant="4500"><img src="img/certificats/lucid-2026-08-12.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 4 500 $, le 12 août 2026."><span class="cert-meta"><span class="cert-date">12&nbsp;août&nbsp;2026</span><span class="cert-amount">4&nbsp;500&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-08-07.webp?v=2" data-date="2026-08-07" data-montant="2500"><img src="img/certificats/lucid-2026-08-07.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 7 août 2026."><span class="cert-meta"><span class="cert-date">7&nbsp;août&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-07-31.webp?v=2" data-date="2026-07-31" data-montant="2000"><img src="img/certificats/lucid-2026-07-31.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 31 juillet 2026."><span class="cert-meta"><span class="cert-date">31&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-07-30.webp?v=2" data-date="2026-07-30" data-montant="2500"><img src="img/certificats/lucid-2026-07-30.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 30 juillet 2026."><span class="cert-meta"><span class="cert-date">30&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-07-24.webp?v=2" data-date="2026-07-24" data-montant="2500"><img src="img/certificats/lucid-2026-07-24.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 500 $, le 24 juillet 2026."><span class="cert-meta"><span class="cert-date">24&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;500&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-07-17.webp?v=2" data-date="2026-07-17" data-montant="2000"><img src="img/certificats/lucid-2026-07-17.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 2 000 $, le 17 juillet 2026."><span class="cert-meta"><span class="cert-date">17&nbsp;juillet&nbsp;2026</span><span class="cert-amount">2&nbsp;000&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-06-22.webp?v=2" data-date="2026-06-22" data-montant="1318"><img src="img/certificats/lucid-2026-06-22.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 318 $, le 22 juin 2026."><span class="cert-meta"><span class="cert-date">22&nbsp;juin&nbsp;2026</span><span class="cert-amount">1&nbsp;318&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/lucid-2026-06-11.webp?v=2" data-date="2026-06-11" data-montant="1165"><img src="img/certificats/lucid-2026-06-11.webp?v=2" width="477" height="342" loading="lazy" decoding="async" alt="Certificat de payout Lucid Trading au nom de Nojah : 1 165 $, le 11 juin 2026."><span class="cert-meta"><span class="cert-date">11&nbsp;juin&nbsp;2026</span><span class="cert-amount">1&nbsp;165&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/topstep-2026-02-23.webp?v=2" data-date="2026-02-23" data-montant="604" data-firme="Topstep"><img class="fit-contain" src="img/certificats/topstep-2026-02-23.webp?v=2" width="337" height="337" loading="lazy" decoding="async" alt="Preuve de payout Topstep au nom de Nojah (@NojahXD) : 604 $, le 23 février 2026."><span class="cert-meta"><span class="cert-date">23&nbsp;février&nbsp;2026, Topstep</span><span class="cert-amount">604&nbsp;$</span></span></a></li>
+        <li><a class="cert" href="img/certificats/topstep-historique.webp" data-date="2025-08-20" data-montant="870" data-firme="Topstep" data-mur="non"><img class="fit-contain" src="img/certificats/topstep-historique.webp" width="477" height="202" loading="lazy" decoding="async" alt="Historique des cinq payouts Topstep de Nojah : le premier, 870 $, demandé le 20 août 2025 et envoyé le 26 août."><span class="cert-meta"><span class="cert-date">20&nbsp;août&nbsp;2025, Topstep</span><span class="cert-amount">870&nbsp;$</span></span></a></li>
       </ul>
     </div>
   </section>
@@ -737,7 +761,7 @@ html.has-viewer { overflow: hidden; }
             <div><dt>Son marché</dt><dd>Le Nasdaq, en futures&nbsp;: NQ et MNQ</dd></div>
             <div><dt>Sa méthode</dt><dd>L’order flow</dd></div>
             <div><dt>En live</dt><dd>Sur TikTok, pendant qu’il trade</dd></div>
-            <div><dt>Comptes funded</dt><dd>Lucid Trading, Topstep et FTMO, tradés avec Weizix, avec des payouts depuis juin&nbsp;2026</dd></div>
+            <div><dt>Comptes funded</dt><dd>Lucid Trading, Topstep et FTMO, tradés avec Weizix, avec des payouts depuis août&nbsp;2025</dd></div>
             <div><dt>FTMO</dt><dd>Challenge et Vérification validés en novembre&nbsp;2026</dd></div>
             <div><dt>En ce moment</dt><dd>La série «&nbsp;1 week-end = 2 setups&nbsp;»</dd></div>
           </dl>
@@ -747,7 +771,7 @@ html.has-viewer { overflow: hidden; }
           <dl class="facts">
             <div><dt>Sa méthode</dt><dd>L’ICT (Inner Circle Trader)</dd></div>
             <div><dt>L’ICT, en bref</dt><dd>La liquidité, la structure du marché et les déséquilibres de prix (fair value gaps)</dd></div>
-            <div><dt>Comptes funded</dt><dd>Lucid Trading, Topstep et FTMO, tradés avec Nojah, avec des payouts depuis juin&nbsp;2026</dd></div>
+            <div><dt>Comptes funded</dt><dd>Lucid Trading, Topstep et FTMO, tradés avec Nojah, avec des payouts depuis août&nbsp;2025</dd></div>
             <div><dt>En ce moment</dt><dd>La série «&nbsp;1 week-end = 2 setups&nbsp;», avec Nojah</dd></div>
           </dl>
         </section>
@@ -836,8 +860,8 @@ var VIDEOS_YOUTUBE = [
   /* ---------- courbe du cumul (escalier : le cumul monte le jour du payout) ---------- */
   var plot = document.getElementById("plot");
   var dots = [], tip, cross, tag;
-  var X0 = Date.UTC(2026, 5, 1), X1 = Date.UTC(2027, 0, 1); // du 1er juin 2026 au 1er janvier 2027
-  var YMAX = 40000;
+  var X0 = Date.UTC(2025, 7, 1), X1 = Date.UTC(2027, 0, 15); // du 1er août 2025 à la mi-janvier 2027
+  var YMAX = 46000;
   function px(iso) { return (utc(iso) - X0) / (X1 - X0) * 1000; }
   function py(v) { return 1000 - v / YMAX * 1000; }
 
@@ -852,7 +876,7 @@ var VIDEOS_YOUTUBE = [
       '<defs><linearGradient id="' + gradId + '" x1="0" y1="0" x2="0" y2="1">' +
       '<stop offset="0" stop-color="#3AE68A" stop-opacity=".16"/>' +
       '<stop offset="1" stop-color="#3AE68A" stop-opacity="0"/></linearGradient></defs>';
-    [10000, 20000, 30000].forEach(function (v) {
+    [10000, 20000, 30000, 40000].forEach(function (v) {
       var l = document.createElementNS(NS, "line");
       l.setAttribute("x1", 0); l.setAttribute("x2", 1000);
       l.setAttribute("y1", py(v)); l.setAttribute("y2", py(v));
@@ -894,12 +918,12 @@ var VIDEOS_YOUTUBE = [
     svg.appendChild(lvl);
     plot.appendChild(svg);
 
-    [["2026-06-01", "juin"], ["2026-07-01", "juil."], ["2026-08-01", "août"], ["2026-09-01", "sept."], ["2026-10-01", "oct."], ["2026-11-01", "nov."], ["2026-12-01", "déc."]].forEach(function (m) {
+    [["2025-08-01", "août 25"], ["2025-12-01", "déc."], ["2026-04-01", "avril 26"], ["2026-08-01", "août"], ["2026-12-01", "déc."]].forEach(function (m) {
       var t = make("span", "tick-x", plot);
       t.style.left = px(m[0]) / 10 + "%";
       t.textContent = m[1];
     });
-    [0, 10000, 20000, 30000].forEach(function (v) {
+    [0, 10000, 20000, 30000, 40000].forEach(function (v) {
       var t = make("span", "tick-y", plot);
       t.style.top = py(v) / 10 + "%";
       t.textContent = dollars(v);
@@ -973,7 +997,7 @@ var VIDEOS_YOUTUBE = [
   /* ---------- l’entrée : le total compte et la courbe se trace, une seule fois,
      quand on les voit et après l’arrivée du nom ---------- */
   var live = document.getElementById("total-live");
-  var TOTAL = 38341;
+  var TOTAL = 44035;
   var canAnimate = !reduceMotion && "IntersectionObserver" in window && window.requestAnimationFrame;
   function tween(duration, step, done) {
     var start = null;
@@ -1139,7 +1163,7 @@ var VIDEOS_YOUTUBE = [
 
     /* la grille laisse la place au mur ; un bouton ouvre les certificats en grand */
     chartFig.closest(".payouts").classList.add("has-wall");
-    moreBtn.textContent = "Voir les " + nCerts + NB + "certificats";
+    moreBtn.textContent = "Voir les " + nCerts + NB + "preuves";
     moreBtn.addEventListener("click", function () {
       if (openViewer) openViewer(0, moreBtn);
       else window.location.href = certLinks[0].getAttribute("href");

@@ -3,7 +3,7 @@
 Le site de Noweiz HUB, avec Nojah (order flow) et Weizix (ICT) : https://noweiz.com/ (l'ancien lien https://azulixnq.github.io/nojah/ y renvoie).
 
 - `index.html` : la page (le style et le script sont dedans, aucun service extérieur).
-- `img/certificats/` : les 14 preuves de payout de Nojah et Weizix, qui tradent ensemble sur les mêmes comptes (certificats au nom de Nojah ; 13 certificats Lucid Trading et 1 preuve Topstep), recadrées depuis ses captures (aucune n'est refaite) ; sur celles d'octobre et de novembre, le QR code et le code du certificat sont masqués.
+- `img/certificats/` : les 20 preuves de payout de Nojah et Weizix, qui tradent ensemble sur les mêmes comptes : 13 certificats Lucid Trading, 4 preuves Topstep, 2 certificats FTMO et l'historique Topstep (`topstep-historique.webp`, pour le premier payout, 870 $ le 20/08/2025). Ce sont les fichiers d'origine envoyés par Nojah le 28/12/2026, seulement réduits ; les QR codes restent visibles à sa demande. `img/lucidmaxx.webp` : l'invitation LucidMaxx, recadrée.
 - `fonts/` : la police du site (licence SIL Open Font License 1.1, voir `fonts/OFL.txt`).
 - `og.jpg` : l'image qui s'affiche quand on partage le lien. `favicon.svg` et `apple-touch-icon.png` : les icônes.
 - `apercu/` : l'ancien lien de l'aperçu, qui renvoie vers la page.
